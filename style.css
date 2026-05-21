@@ -25,3 +25,53 @@ background: #000000;
 .navigation-link:hover{
     color:#f2a900 !important;
 }
+
+html{
+    scroll-behavior: smooth;
+}
+
+body{
+    background: #252525;
+    font-family: "Roboto Slab", serif;
+}
+
+/* Main Heading Font */
+.m-heading{
+    font-family: "Roboto Slab", serif;
+}
+
+.text-white{
+    color: #ffffff;
+}
+
+/* Main Container height */
+.main-container{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content: center;
+    align-items: center;
+    background-image: url('Geometry Dash.jpg');
+    background-attachment: fixed;
+    background-size: cover;
+}
+
+/* Aligning items in the main row */
+
+.main_row {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/*Changing Name Font Size*/
+.main_row h1 {
+    font-size: 5rem;
+}
+
+/*Making The Main Image The Size Of The Screen*/
+.main_row img {
+    width: auto;
+    height: 100vh;
+}
+
